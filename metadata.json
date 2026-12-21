@@ -1,0 +1,6 @@
+{
+  "name": "NIGHT SHIFT: The Abandoned Facility",
+  "description": "A first-person online cooperative 3D survival horror game for 1–4 players. Restore power, solve facility objectives, evade Subject 09, and escape before 2:17 AM swallows you whole.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
